@@ -2,7 +2,7 @@
 
 Name:		vlc-plugins-freeworld
 Version:	3.0.24
-Release:	1%{?dist}
+Release:	2%{?dist}
 Summary:	H.264, and HEVC codec plugins for VLC media player
 License:	GPL-2.0-or-later AND LGPL-2.1-or-later
 URL:		https://www.videolan.org
@@ -222,6 +222,9 @@ find %{buildroot}%{_libdir} -name '*.la' -delete
 
 
 %changelog
+* Fri Dec 18 2026 Leigh Scott <leigh123linux@gmail.com> - 3.0.24-2
+- Rebuild for x265
+
 * Thu Sep 24 2026 Dominik Mierzejewski <dominik@greysector.net> - 3.0.24-1
 - update to 3.0.24
 - drop removed configure options
